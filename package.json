@@ -1,0 +1,23 @@
+{
+  "name": "job-queue-processor",
+  "version": "1.0.0",
+  "description": "Concurrent job queue processor with retry logic",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "job-queue",
+    "concurrency",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
